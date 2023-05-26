@@ -1,3 +1,5 @@
+## Uploading data
+
 <b>Outbreak data file</b>
       
 A csv file containing outbreak data can be uploaded to the app.
